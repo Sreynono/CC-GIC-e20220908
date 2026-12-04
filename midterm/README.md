@@ -27,6 +27,7 @@
 
 ## 7. README Question
 **Why `/api/health` and not `/` for api-tg (1–3 sentences):**
+**Because /api/health is a dedicated lightweight endpoint hosted directly by the api-1 backend service, whereas / belongs to the frontend web servers (site-a and site-b) and does not exist on the API instance. Probing /api/health verifies that the API application itself is actively serving /api/* routes and prevents false 404 health-check failures.**
 
 ## Clean-Up Confirmation
-- [ ] `route-alb`, `site-tg`, `api-tg`, `site-a`, `site-b`, `api-1`, `svc-sg`, `edge-sg`, `route-igw`, and `route-vpc` deleted.
+- [x] `route-alb`, `site-tg`, `api-tg`, `site-a`, `site-b`, `api-1`, `svc-sg`, `edge-sg`, `route-igw`, and `route-vpc` deleted.
