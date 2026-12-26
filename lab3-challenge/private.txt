@@ -1,0 +1,1 @@
+Internal / private test file - should return AccessDenied via public URL.
