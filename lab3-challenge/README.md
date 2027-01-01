@@ -6,7 +6,7 @@ Copy this template to `cc-lab-YOUR_ID/lab3-challenge/README.md` in your own repo
 - **Student ID: e20220908**
 - **Learner Lab user name:voclabs/user5623409=SOEURY_SREYNO**
 - **Bucket name: clab-datastore-20220908**
-- **Date completed:**
+- **Date completed: 26/12/2026**
 
 ---
 
