@@ -98,3 +98,4 @@ One suggestion an AI tool gave you and how you checked it.
 - [x] `clab-efs` and **Backup Volume** deleted.
 - [x] Security groups `efs-sg` and `ec2instances-sg` deleted.
 - [x] S3 bucket emptied and deleted.
+
